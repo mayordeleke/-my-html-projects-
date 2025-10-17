@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> CSS shadow</title>
+        <style>
+            body{
+                background-color: burlywood;
+            }
+            h1 {
+                background-color: blue;
+                color: white ;
+                text-shadow: blue, 2px 2px;
+            }
+            h2{
+                background-color: brown;
+            }
+            /* styling for border*/
+            p.dotted {border-style: dotted;border-color: red; }
+            p.dashed {border-style: dashed; border-color: green;}
+            p.solid {border-style: solid; border-color: orangered}
+            p.double {border-style: double; border-color:blue }
+            p.groove {border-style: groove;border-color:blue }
+            p.ridge {border-style: ridge;border-color:blue }
+            p.inset {border-style: inset;border-color:blue }
+            p.outset {border-style: outset;border-color:blue }
+            p.none {border-style: none;border-color:blue }
+            p.hidden {border-style: hidden;}
+            p.mix {border-style: dotted dashed solid double;border-color:blue ;}
+            /* css box shadow **/
+            .div1{
+                height: 200px;
+                width: 150px;
+                background-color: blue;
+                box-shadow: 10px 10px 20px red;
+                opacity: 60%;
+            }
+            p#jesus{
+                color: white;
+                line-height: 10px;
+                text-shadow: 10px 10px 20px red;
+                margin: 10px;
+              
+            }
+             /* CSS gradients**/
+             .div2{
+                height: 300px;
+                width: 150px;
+                background: linear-gradient(to right red green blue);
+                
+                }
+
+        </style>
+    </head>
+    <body>
+        <h1> I am great</h1>
+        <h2> We are great</h2>
+        <h3> Nigeria is great</h3>
+        <h4> The boader style property</h4>
+        <!-- Border property-->
+        <p>This property specifies what kind of border to display:</p>
+
+        <p class="dotted">A dotted border.</p>
+        <p class="dashed">A dashed border.</p>
+        <p class="solid">A solid border.</p>
+        <p class="double">A double border.</p>
+        <p class="groove">A groove border.</p>
+        <p class="ridge">A ridge border.</p>
+        <p class="inset">An inset border.</p>
+        <p class="outset">An outset border.</p>
+        <p class="none">No border.</p>
+        <p class="hidden">A hidden border.</p>
+        <p class="mix">A mixed border.</p>
+       <!-- Box model-->
+        <div class="div1"> 
+        <p id="jesus"> i love Jesus</p>
+        </div>
+        <br><br>
+        <div class="div2"> 
+
+        </div>
+
+    </body>
+</html>

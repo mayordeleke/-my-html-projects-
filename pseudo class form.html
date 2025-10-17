@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Form </title>
+        <style>
+            #bay{
+                background-color: navajowhite;
+            }
+            #farm{
+                height: 350px;
+                width: 270px;
+                background-color: green;
+            }
+            .form{
+                margin: 5px;
+                margin-top: 15px;
+            }
+            input:required{
+                background-color: blue;
+            }
+
+        </style>
+    </head>
+    <body id="bay">  
+        <div id="farm">
+            
+        <form>
+            <label for="Username"> Username</label>
+            <input type="text" id="username" maxlength="70px" required>
+            <label for="passwords"> Password</label>
+            <input type="password" id="passwords" maxlength="70px">
+            <Label for="COUNTRY " id="country">Country</Label>
+            <Select>
+                <option value="country"> Nigeria</option>
+                   <option value="country"> <img src="gmail.png" alt="gmail">South Africa </option>
+                   <option value="country"> Tanzania</option>
+                   <option value="country"> others</option>
+            </Select><br> <br>
+            
+            <textarea name="your values" id="values" rows="12" cols="10"> Value</textarea>
+        </div>
+              <fieldset>
+            <legend> Student Data
+                <label for="firstname"> Firstname</label> 
+                <input type="text" id="firstname">
+            </legend>
+        </fieldset>
+    </form>
+<form action="#"
+oninput="x.value=parseInt(a.value)+parseInt(b.value)">
+  0
+  <input type="range" id="a" name="a" value="50">
+  100 +
+  <input type="number" id="b" name="b" value="50">
+  =
+  <output name="x" for="a b"></output>
+  <br><br>
+  <input type="submit">
+</form>
+<form action="s">
+     <input type="radio" name="gender" value="male" checked> Male<br>
+  <input type="radio" name="gender" value="female"> Female<br>
+  <input type="radio" name="gender" value="other"> Other<br><br>
+  <input type="submit">
+</form>
+<form action="unilag.com" method="post">
+    <label for="vehicle"></label>
+    <input type="checkbox" name="vehicle1" id="vehicle" value="toyota"> Toyota<br>
+     <input type="checkbox" name="vehicle2" id="vehicle" value = " benz"> Benz<br>
+      <input type="checkbox" name="vehicle3" id="vehicle" value="lexus"> Lexus <br><br>
+      <input type="submit">
+</form>
+<form action="s">
+    Select your favourite colour:
+    <input type="color" name="favcolor" value="#ff0000"><br>
+    Your Birthday:
+    <input type="date" name="bday">
+
+</form>
+
+ </body>
+</html>

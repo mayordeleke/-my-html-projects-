@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title> css specificity </title>
+    <style>
+        * {
+            color: red;
+        }
+        h1 {
+            background-color: blue;
+            /*color: white;*/
+            border: 10px;
+            border-color: yellow;
+            padding-top: 2px;
+             }
+             /* pseudoelement selctor */
+             h1::first-letter{
+                color: black;
+                font-family: 'Times New Roman', Times, serif;
+            }
+            a:link{
+              border: 5px;
+              background-color: blue;
+              border-color: black;
+              color: white;
+            }
+            a:active{
+                color: red;
+            }
+            a:hover{
+                color: yellow;
+            }
+    </style>
+    </head>
+    <body>
+    <!--<h1> God is great </h1>-->
+    <h1> Mayordeleke</h1>
+    <a hreflang="englisl" href="www.unilag.edu.ng"> Home</a>
+    </body>
+</html>

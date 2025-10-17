@@ -1,0 +1,89 @@
+
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function myName () {
+                document.getElementById("mayor").innerHTML = "Lagos is big";
+                document.getElementById("mayor").style.fontFamily = "Time New Roman";
+            } 
+        </script>
+        
+    </head>
+<body>
+
+<h2 style="font-family:'Times New Roman', Times, serif;">What Can JavaScript Do?</h2>
+<p   id="mayor"> Lagos is a city</p>
+<button type="button" onclick="myName()"> java </button>
+
+<p id="demo">JavaScript can change HTML content.</p>
+
+<p id="hay"> My first JavaScript Code</p>
+<button type="button" onclick="document.getElementById('hay').innerHTML = 'Welcome back'">just click</button>
+<script>
+    document.getElementById("hay").innerHTML = "Happy eid fitr"
+</script>
+<p id="ghetto"></p>
+<script>
+    document.getElementById("ghetto").innerHTML = 7+1000
+    document.write(10000000+100);
+    //window.alert("hello welcome to my page");
+    console.log("hello world!");
+</script>
+<!--button type="button" onclick="document.write(10000+500)"> click me</button-->
+<p id="calc"></p>
+<p id="mom"></p>
+<p id ="pwr"> </p>
+<p id = "maths"></p>
+<script>
+    var x, y, z, w;
+    w = 100;
+    x = 100;
+    y  =  500;
+    z = x + y;
+    document.getElementById("calc").innerHTML = "the sum is : " + z 
+    document.getElementById("pwr").innerHTML = z**2;
+    
+    ocument.getElementById("mom").innerHTML = Math.pow(y,2);
+    document.getElementById("maths").innerHTML = (w==x) + "<br>" + (x==y);
+    alert =  z; 
+</script>
+<p id = "myid"></p>
+<P id="mycar"></P>
+<p id="time"></p>
+<script>
+    var person =  {
+        firstName : "Apena",
+        lastName : "Azeez",
+       age : "23"
+
+};
+document.getElementById("myid").innerHTML = person.firstName + "" + "is" +  "" + person.age
+var car = [ "volvo", 'toyota', 'BMV'];
+document.getElementById("mycar").innerHTML = car[1];
+document.getElementById("time").innerHTML = typeof " Jonnah" + "<br>" + typeof 34 + "<br>" + typeof person ;
+
+</script>
+<p> This dispaly the sum of the parameters in the function</p>
+<p id="para"></p>
+<script>
+    function mycalac (x,y)
+    {
+        return x * Y;
+    }
+    document.getElementById("para").innerHTML = mycalac(2,10)
+</script>
+<p id="hen"></p>
+<h1> 
+
+666666666665</h1>                                                                           l
+<script>
+function myFunction(p1, p2) {
+  return p1 * p2;
+}
+document.getElementById("hen").innerHTML = myFunction(4, 3);
+</script>
+
+</body>
+</html>     

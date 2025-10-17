@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> 3d rotation </title>
+        <style>
+            body {
+              background : rgba(200, 100, 50, 0.5);
+            }
+            h1{
+                color: blue;
+                font-family: Arial, Helvetica, sans-serif;
+             text-align: center;
+            }
+            /* center the cube and set perspective */
+            .cubecontainer{
+                perspective: 800px;
+                width: 200px;
+                height: 200px;
+                margin: 100px auto;
+            }
+            /* cube styling and animation*/
+            .cube{
+                width: 100%;
+                height: 100%;
+                position: relative;
+                transform-style: preserve-3d;
+                animation: cubespin 8s infinite linear;
+                will-change:transform;
+            }
+            /* face styling */
+             .face{
+                position: absolute;
+                width: 200px;
+                height: 200px;
+                background: rgba(6, 93, 233, 0.5);
+                border: 2px solid #000;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: white;
+                font-family: Arial, Helvetica, sans-serif;
+                font-size: 20px;
+                box-sizing: border-box;
+             }
+             /*position each face in 3d space */
+             .front  { transform: translateZ(100px); background: rgba(100, 149, 237, 0.8);}
+             .back   { transform: translateZ(-100px) rotateY(180deg); background: rgba(255, 99, 71, 0.8);}
+             .left   { transform: translateX(-100px) rotateY(-90deg); background: rgba(150, 205, 50, 0.8);}
+             .right  { transform: translateX(100px)  rotateY(90deg);  background: rgba(100, 149, 237, 0.8)} 
+             .top    { transform: translateY(-100px) rotateX(90deg);  background: rgba(148, 0, 211, 0.8);}
+             .bottom { transform: translateY(100px)  rotatex(-90deg); background: rgba(255, 165, 0, 0.8);}
+             @keyframes cubespin {
+                 from   { transform: rotateX(0deg) rotateY(0deg);}
+                 to  { transform: rotateX(360deg) rotateY(360deg);}
+             }
+        </style>
+    </head>
+    <body>
+        <!-- 3d rotation-->
+         <h1> A Cube spin </h1>
+        <div class="cubecontainer">
+            <div class="cube">
+            <div class="face front"> front </div>
+            <div class="face back"> back</div>
+            <div class="face left"> left</div>
+            <div class="face right"> right</div>
+            <div class="face top"> top </div>
+            <div class="face bottom"> bottom </div>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<Html>
+    <Head>
+        <title> html dropdown</title>
+        <meta charset="UTF-8">
+        <style>
+           *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+           }
+           body{
+            font-family: Arial, Helvetica, sans-serif;
+           }
+           .navmenu{
+            background-color: #333;
+            list-style: none;
+            display: flex;
+            justify-content: left;
+           }
+           .navitem{
+            position: relative;
+           }
+           .navitem a{
+            display: block;
+            color: white;
+            text-decoration: none;
+            position: 15px 20px;
+            font-size: 18px;
+            margin-right: 20px;
+           }
+           .navitem a:hover{
+            background-color: #555;
+           }
+           .dropdown{
+            list-style: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #444;
+            min-width: 160px;
+            display: none;
+           }
+           .dropdown li{
+            display: block;
+           }
+           .dropdown a{
+            padding: 10px 15px;
+            font-size: 16px;
+           }
+           .dropdown a:hover{
+            background-color: #666;
+           }
+           .navitem:hover .dropdown{
+            display: block;
+           }
+        </style>
+    </Head>
+    <body>
+      <nav>
+        <ul class="navmenu">
+            <li class="navitem"> 
+                <a href="wwwj"> Home</a>
+                <ul class="dropdown">
+                 <li> <a href="r"> About us</a></li>
+                 <li> <a href="#"> Our team</a></li>
+                 <li> <a href="#"> Mission</a></li>
+                 </ul>
+                 </li>
+                <li class="navitem">
+                    <a href="#"> Services</a>
+                    <ul class="dropdown">
+                     <li> <a href="#"> Web Development</a></li>
+                     <li> <a href="#"> SEO</a></li>
+                     <li><a href="#"> Graphics Design</a></li>
+                    </ul>
+                </li>
+                <li class="navitem">
+                    <a href="#"> Products</a>
+                  <ul class="dropdown">
+                  <li> <a href="#"> hardware</a></li>
+                  <li> <a href="#"> software</a> </li>
+                  <li> <a href="#">  Internet Service</a></li>
+                  </ul>
+                </li>
+                <li class="navitem">
+                    <a href="#"> Contact</a>
+                  <ul class="dropdown">
+                    <li> <a href="#">Email</a></li>
+                    <li><i style="color: white;">Phone: 08083864675</i></li>
+                    <li> <a href="#"> Support</a></li>
+                  </ul>
+                </li>
+        </ul>
+      </nav> 
+    </body>
+</Html>
